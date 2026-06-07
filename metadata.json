@@ -1,0 +1,8 @@
+{
+  "name": "AI Task Agent for Confluence & Jira",
+  "description": "An AI-powered agent that reads specifications from Confluence, breaks down tasks into Jira issues, and tracks implementation progress in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
